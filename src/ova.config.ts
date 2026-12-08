@@ -38,7 +38,7 @@ export const ovaConfig: OvaConfig = {
     "Diferenciar os eixos principal e transversal.",
     "Traduzir um objetivo visual em propriedades CSS.",
   ],
-  publico: 'Estudantes de 14 a 17 anos (Ensino Médio Técnico)',
+  publico: 'Estudantes dos cursos de informática',
   categoria: 'Produção Didático-Tecnológica / Objeto Virtual de Aprendizagem (OVA)',
   autor: {
     nome: "Douglas Barbosa Sousa",
